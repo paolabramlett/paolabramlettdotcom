@@ -118,6 +118,19 @@
   to = "/es/#services"
   status = 301
 
+# Page content data (hire page placeholders live there) is build input, not site content
+[[redirects]]
+  from = "/content/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/resume/README.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
 # The optional page generator is not part of the site
 [[redirects]]
   from = "/tools/*"
@@ -131,6 +144,12 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "SAMEORIGIN"
+
+# Résumés are linked only from the noindex employer page; keep them out of search too
+[[headers]]
+  for = "/resume/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
 
 [[headers]]
   for = "/img/*"
