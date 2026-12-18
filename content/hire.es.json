@@ -104,16 +104,16 @@
         "tag": "Freelance · Landing page · Viajes",
         "title": "OLARA: una landing de membresía para mujeres que viajan",
         "summary": "Una página de ventas larga para la comunidad de pago de ST Travel para mujeres viajeras. La diseñé en Figma, escribí el copy y la construí, de la lista de espera al lanzamiento.",
-        "role": "Product Designer y desarrolladora (freelance)",
+        "role": "Diseñadora de Producto y Desarrolladora (freelance)",
         "scope": "UX, copywriting, diseño visual, motion y desarrollo front-end",
         "status": "En vivo",
         "statusTone": "live",
         "did": [
-          "Estructuré la historia del gancho al checkout: testimonios, carta de los fundadores, planteamiento del problema, beneficios, masterclasses, comparación de valor y preguntas frecuentes",
-          "A medio proyecto cambié a una dirección inmersiva y animada, y reajusté el alcance de las secciones con el cliente para no salirnos del plan",
-          "La construí a partir del diseño en Figma con Claude Code: skip link, SEO y metadatos para redes, contacto por WhatsApp; la publiqué en el servidor del cliente"
+          "Estructuré la historia del gancho al checkout: testimonios, carta de las fundadoras, planteamiento del problema, beneficios, masterclasses, comparación de valor y preguntas frecuentes",
+          "A medio proyecto cambié a una dirección inmersiva y animada, y reajusté el alcance de las secciones con ST Travel para no salirnos del plan",
+          "La construí a partir del diseño en Figma con Claude Code: skip link, SEO y metadatos para redes, contacto por WhatsApp; la publiqué en el servidor de ST Travel"
         ],
-        "outcome": "En vivo en olara.sttravelshop.com. Después, el cliente me pidió rediseñar el sitio principal de ST Travel.",
+        "outcome": "En vivo en olara.sttravelshop.com. Después, ST Travel me pidió rediseñar su sitio principal.",
         "link": {
           "label": "Visitar el sitio en vivo",
           "href": "https://olara.sttravelshop.com/",
