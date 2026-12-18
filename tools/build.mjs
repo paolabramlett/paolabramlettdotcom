@@ -147,7 +147,7 @@ function nav(mode, page) {
     const other = page && ROUTES[page] ? ROUTES[page] : ROUTES.home;
     const enCur = L === 'en' ? ' aria-current="true"' : '';
     const esCur = L === 'es' ? ' aria-current="true"' : '';
-    lang = `<div class="lang" role="group" aria-label="${UI[L].language}"><a href="${other.en}" hreflang="en" lang="en"${enCur} aria-label="English">EN</a><span class="lang__sep" aria-hidden="true">/</span><a href="${other.es}" hreflang="es" lang="es"${esCur} aria-label="Español">ES</a></div>`;
+    lang = `<div class="lang" role="group" aria-label="${UI[L].language}"><a href="${other.en}" hreflang="en" lang="en"${enCur}>EN<span class="sr-only"> English</span></a><span class="lang__sep" aria-hidden="true">/</span><a href="${other.es}" hreflang="es" lang="es"${esCur}>ES<span class="sr-only"> Español</span></a></div>`;
   }
   const t = k => esc(UI[L][k]);
   const sheetSvc = SERVICE_KEYS.map((k, i) => `<a class="small" href="${r(k)}" style="--i:${i + 1}"${mode === 'toggle' ? ` data-es="${attr(UI.es.svc[k][0])}"` : ''}>${esc(UI[L].svc[k][0])}</a>`).join('\n    ');
