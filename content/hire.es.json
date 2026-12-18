@@ -1,0 +1,233 @@
+{
+  "//": [
+    "Contenido de /es/contratar (español). `node tools/build.mjs` lo convierte en es/contratar/index.html.",
+    "PLACEHOLDERS: cualquier valor con texto entre [corchetes] es un placeholder. Se queda aquí pero nunca se muestra.",
+    "Un campo con placeholder se oculta; si un elemento depende de él (una fila de experiencia sin fechas, una caja de resultado), también se oculta.",
+    "REFERENCIAS: la sección está apagada. Para activarla, cambia testimonials.enabled a true Y dale a por lo menos un elemento una cita, nombre y rol reales (sin corchetes), luego corre el build.",
+    "Solo se muestran los elementos con los tres campos reales; la cuadrícula se adapta a 1, 2 o 3 tarjetas. Apagada, no se renderiza nada y el menú nunca la enlaza."
+  ],
+  "meta": {
+    "title": "Paola Bramlett | Senior Product Designer que también programa",
+    "description": "Senior Product Designer con más de 7 años en productos web y móviles. Construyo design systems en Figma y los convierto en código Flutter y web. Disponible para roles remotos desde enero de 2027."
+  },
+  "nav": {
+    "label": "Página",
+    "home": "Paola Bramlett, inicio",
+    "menu": "Menú",
+    "language": "Idioma",
+    "links": [
+      { "label": "Lo que aporto", "href": "#bring" },
+      { "label": "Proyectos", "href": "#work" },
+      { "label": "Experiencia", "href": "#experience" },
+      { "label": "Herramientas", "href": "#toolkit" },
+      { "label": "Contacto", "href": "#contact" }
+    ],
+    "resume": "Descargar CV"
+  },
+  "links": {
+    "resume": "/resume/paola-bramlett-cv.pdf",
+    "email": "mailto:paolabramlett@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/paolabramlett",
+    "github": "https://github.com/paolabramlett"
+  },
+  "hero": {
+    "availability": "Abierta a roles remotos · Disponible desde enero de 2027",
+    "h1": ["Senior Product Designer", "que también programa."],
+    "intro": "Soy Paola, product designer con más de 7 años diseñando productos web y móviles para equipos en México, Estados Unidos, Canadá y Europa. Construyo design systems en Figma y los convierto en código Flutter y web, para que lo que recibe el equipo de desarrollo ya esté cerca de producción.",
+    "ctas": [
+      { "label": "Descargar CV (PDF)", "href": "resume", "style": "primary" },
+      { "label": "Escríbeme", "href": "email", "style": "secondary" },
+      { "label": "LinkedIn", "href": "linkedin", "style": "secondary" }
+    ],
+    "factsLabel": "Datos rápidos",
+    "facts": [
+      { "label": "Experiencia", "value": "Más de 7 años", "sub": "Diseño de producto para clientes en México, EE. UU., Canadá y Europa" },
+      { "label": "Zona horaria", "value": "UTC−6 · Oaxaca", "sub": "Coincide con la mayor parte del horario laboral de EE. UU." },
+      { "label": "Idiomas", "value": "Español e inglés", "sub": "Fluida y en trato directo con clientes en ambos" },
+      { "label": "Busco", "value": "Roles remotos", "sub": "Tiempo completo o contrato · Senior Product Designer, Design Engineer" }
+    ]
+  },
+  "bring": {
+    "eyebrow": "Lo que aporto",
+    "title": ["Diseño que sobrevive", "al handoff."],
+    "lead": "La mayor parte de mi trabajo pasa donde el diseño se encuentra con la ingeniería. Ahí es donde los productos suelen perder calidad, y donde más aporto.",
+    "items": [
+      { "n": "01", "title": "Design systems que se vuelven código", "body": "Construyo design systems en Figma con variables y componentes, y los convierto en tokens y un tema de Flutter que el equipo usa directamente. Diseño y código siempre en sincronía." },
+      { "n": "02", "title": "Diseño y también construyo", "body": "Prototipo y desarrollo en Flutter y en web, con agentes de IA que trabajan en fases revisadas. El equipo recibe una referencia que funciona, no solo un archivo estático." },
+      { "n": "03", "title": "Pensamiento de producto desde el día uno", "body": "PRDs, documentos de alcance y recortes de MVP, escritos junto con founders y clientes. Me importa qué sale primero y por qué, no solo cómo se ve." }
+    ]
+  },
+  "work": {
+    "eyebrow": "Proyectos seleccionados",
+    "title": ["Productos reales.", "Restricciones reales."],
+    "lead": "Los nombres de los clientes están protegidos por NDA. Con gusto te muestro las pantallas y los archivos reales en una llamada.",
+    "labels": { "newTab": "(se abre en una pestaña nueva)", "role": "Rol", "scope": "Alcance", "status": "Estado", "did": "Lo que hice", "outcome": "Resultado" },
+    "cases": [
+      {
+        "id": "roomly",
+        "tag": "Producto propio · Hotelería · SaaS",
+        "title": "Roomly: una recepción para hoteles pequeños que funcionan por WhatsApp",
+        "summary": "Mi propio producto. Una herramienta de reservas y recepción para hoteles pequeños y familiares en Oaxaca, pensada para el personal que maneja las reservas desde el celular.",
+        "role": "Fundadora · diseño de producto y desarrollo",
+        "scope": "Discovery, design system, web app (PWA), flujo de reserva para huéspedes",
+        "status": "En diseño · piloto con 2 hoteles",
+        "statusTone": "dev",
+        "did": [
+          "Hice discovery con dos hoteles familiares que llevan sus reservas en una hoja de cálculo con colores",
+          "Diseñé la recepción alrededor de una sola pregunta: ¿qué necesita mi atención hoy?",
+          "Diseñé los flujos de escritorio y móvil, incluida la cotización y la reserva del huésped desde el celular"
+        ],
+        "outcome": "Piloto con dos hoteles familiares en Puerto Escondido. Recorrido completo a solicitud.",
+        "link": { "label": "Recorrido a solicitud", "href": "#contact" },
+        "visual": { "src": "/img/hire/roomly", "w2": 1360, "h2": 1740, "alt": "Recepción de Roomly en una laptop, con las llegadas del día, pagos pendientes y estado de las habitaciones, y la cotización de un huésped abierta en un teléfono", "caption": "Roomly · vista parcial" }
+      },
+      {
+        "id": "student-org",
+        "tag": "Móvil · Design system · Desarrollo",
+        "title": "De un prototipo web a una app nativa de iOS, de principio a fin",
+        "summary": "Una app de membresías, cuotas y eventos para organizaciones estudiantiles. Tomé el prototipo web del founder y lo convertí en un producto iOS con alcance definido, diseñado y construido.",
+        "role": "Senior Product Designer · líder de diseño y desarrollo",
+        "scope": "Design system, alcance, app en Flutter, backend en Supabase",
+        "status": "En desarrollo",
+        "statusTone": "dev",
+        "did": [
+          "Construí primero el design system en Figma y luego generé el tema de Flutter a partir de él",
+          "Escribí el alcance y los documentos de handoff para Flutter; hice llamadas de feedback con el founder",
+          "Dirigí el desarrollo con agentes de IA por fases y me encargué de la revisión de código y los merges"
+        ],
+        "outcome": "[Agregar: ej. fase de diseño aprobada en X semanas · N pantallas · N componentes]",
+        "link": { "label": "Recorrido a solicitud", "href": "#contact" },
+        "visual": { "src": "/img/hire/student-org", "w2": 1024, "h2": 1280, "alt": "Visualización de concepto de dos iPhone con una app para organizaciones estudiantiles: un anillo de avance de cuotas con próximos eventos y una lista de miembros", "caption": "Visualización de concepto · pantallas reales bajo NDA" }
+      },
+      {
+        "id": "olara",
+        "tag": "Freelance · Landing page · Viajes",
+        "title": "OLARA: una landing de membresía para mujeres que viajan",
+        "summary": "Una página de ventas larga para la comunidad de pago de ST Travel para mujeres viajeras. La diseñé en Figma, escribí el copy y la construí, de la lista de espera al lanzamiento.",
+        "role": "Product Designer y desarrolladora (freelance)",
+        "scope": "UX, copywriting, diseño visual, motion y desarrollo front-end",
+        "status": "En vivo",
+        "statusTone": "live",
+        "did": [
+          "Estructuré la historia del gancho al checkout: testimonios, carta de los fundadores, planteamiento del problema, beneficios, masterclasses, comparación de valor y preguntas frecuentes",
+          "A medio proyecto cambié a una dirección inmersiva y animada, y reajusté el alcance de las secciones con el cliente para no salirnos del plan",
+          "La construí a partir del diseño en Figma con Claude Code: skip link, SEO y metadatos para redes, contacto por WhatsApp; la publiqué en el servidor del cliente"
+        ],
+        "outcome": "En vivo en olara.sttravelshop.com. Después, el cliente me pidió rediseñar el sitio principal de ST Travel.",
+        "link": {
+          "label": "Visitar el sitio en vivo",
+          "href": "https://olara.sttravelshop.com/",
+          "external": true
+        },
+        "visual": {
+          "src": "/img/hire/olara",
+          "focus": "center",
+          "w2": 1360,
+          "h2": 1740,
+          "alt": "Hero de la landing de OLARA: titular 'Descubre el mundo con la libertad de saber elegir' sobre una foto de la costa",
+          "caption": "OLARA · sitio en vivo"
+        }
+      },
+      {
+        "id": "fleet",
+        "enabled": false,
+        "tag": "Logística · IA · Web app",
+        "title": "Predecir fallas en camiones, empezando por datos que los conductores sí van a registrar",
+        "summary": "Registros manuales rápidos más datos de herramientas conectadas, para que la IA anticipe fallas antes de que sucedan.",
+        "role": "Senior Product Designer",
+        "scope": "[Agregar: investigación, flujos, design system, prototipo…]",
+        "status": "En desarrollo",
+        "statusTone": "dev",
+        "did": [
+          "[Agregar: el principal problema de usuario que descubriste]",
+          "[Agregar: una decisión de diseño clave y por qué]",
+          "[Agregar: cómo trabajaste con el equipo de ingeniería / IA]"
+        ],
+        "outcome": "[Agregar: un resultado, hito o señal de validación]",
+        "link": { "label": "Ver caso de estudio", "href": "/work/ai-fleet-maintenance-platform/?lang=es" },
+        "visual": { "src": "/img/hire/fleet", "w2": 1360, "h2": 907, "alt": "Visualización de concepto de un dashboard de mantenimiento de flotillas en una tablet, con lista de camiones, una gráfica de salud y una alerta", "caption": "Visualización de concepto · pantallas reales bajo NDA" }
+      },
+      {
+        "id": "genogram",
+        "tag": "Salud mental · Web app",
+        "title": "Una herramienta de genogramas que los terapeutas sí quieren usar",
+        "summary": "Las herramientas existentes eran saturadas y lentas. Diseñé un canvas más tranquilo que hace legible de un vistazo el sistema familiar de un paciente.",
+        "role": "Diseñadora UX/UI",
+        "scope": "UX, UI y diseño de interacción del canvas",
+        "status": "En uso",
+        "statusTone": "live",
+        "did": [
+          "Puse el canvas primero y quité las herramientas del camino",
+          "Diseñé para escanear, no para buscar, así se encuentra a las personas más rápido",
+          "Elegí claridad en lugar de igualar funciones de herramientas más viejas"
+        ],
+        "outcome": "[Agregar: un resultado medible o una cita de un terapeuta]",
+        "link": { "label": "Ver caso de estudio", "href": "/work/genogram-tool-for-therapists/?lang=es" },
+        "visual": { "src": "/img/hire/genogram", "w2": 1360, "h2": 907, "alt": "Visualización de concepto de un canvas de genograma en una laptop, con tres generaciones de una familia y líneas de relación", "caption": "Visualización de concepto · pantallas reales bajo NDA" }
+      }
+    ],
+    "tooling": {
+      "tag": "Design ops · Herramientas internas",
+      "title": "Un flujo de diseño a código con IA",
+      "body": "Un conjunto reutilizable de skills y documentos que convierte un design system de Figma en un catálogo JSON y un tema de Flutter, y mantiene a los agentes de IA fieles a la intención del diseño en varios productos.",
+      "link": { "label": "Pídeme un recorrido", "href": "#contact" }
+    }
+  },
+  "process": {
+    "eyebrow": "Cómo trabajo",
+    "title": ["Cómo trabajo", "en equipo."],
+    "lead": "He trabajado directamente con founders, PMs e ingenieros, muchas veces como la única diseñadora. Este es el ritmo que aporto.",
+    "steps": [
+      { "n": "01", "title": "Entender", "body": "Kickoff con founders y PMs, datos existentes y restricciones. Escribo qué estamos resolviendo antes de diseñar cualquier cosa." },
+      { "n": "02", "title": "Definir", "body": "PRD o documento de alcance, flujos de usuario y sitemap. Acordamos juntos el recorte del MVP." },
+      { "n": "03", "title": "Diseñar el sistema", "body": "Primero componentes y variables, luego pantallas. Reviso la accesibilidad (contraste WCAG AA) sobre la marcha." },
+      { "n": "04", "title": "Lanzar con ingeniería", "body": "Documentos de handoff, tokens en código, QA de diseño durante el desarrollo y una revisión de lo que de verdad sale." }
+    ]
+  },
+  "toolkit": {
+    "eyebrow": "Herramientas",
+    "title": ["Las herramientas", "detrás del trabajo."],
+    "groups": [
+      { "name": "Diseño", "items": ["Figma", "Variables y componentes", "Prototipado", "FigJam", "QA de diseño", "WCAG AA"] },
+      { "name": "Desarrollo", "items": ["Flutter", "HTML / CSS / JS", "Supabase", "Git · GitHub y GitLab", "Netlify", "Claude Code"] },
+      { "name": "Producto", "items": ["PRDs y documentos de alcance", "Notion", "Flujos de usuario y sitemaps", "Llamadas con founders y clientes", "Español e inglés"] }
+    ]
+  },
+  "experience": {
+    "eyebrow": "Experiencia",
+    "title": ["Dónde", "he trabajado."],
+    "lead": "CV completo con fechas y referencias disponible en PDF.",
+    "rows": [
+      { "dates": "ago 2023 – ene 2027", "role": "Senior Product Designer", "company": "Geekbears · remoto", "description": "Diseño y desarrollo de productos para clientes en salud mental, educación, logística, bienes raíces y hotelería. Design systems en Figma, apps en Flutter, PRDs y documentos de alcance, trabajando directamente con founders y el equipo de desarrollo." },
+      { "dates": "sep 2025 – mar 2026", "role": "Diseñadora UX/UI", "company": "AskTuring AI", "description": "Renové la interfaz del producto y diseñé funciones nuevas con el equipo, trabajando de la mano con desarrollo para agilizar el handoff y que cada función saliera a tiempo y con alta calidad." },
+      { "dates": "2021 – hoy", "role": "Product Designer y desarrolladora", "company": "Freelance · Paola Bramlett", "description": "Sitios web, web apps y primeras apps para pequeños negocios y founders, del discovery y el diseño al lanzamiento, el hosting y el mantenimiento." },
+      { "dates": "2017 – 2022", "role": "Social Media Marketing Manager", "company": "Freelance · Paola Bramlett", "description": "Estrategia y diseño de contenido mensual para marcas de servicios legales, hotelería y coaching de liderazgo: calendarios de contenido, carruseles, reels y clips de podcast, hechos con plantillas de marca reutilizables." }
+    ]
+  },
+  "testimonials": {
+    "enabled": false,
+    "eyebrow": "Referencias",
+    "title": ["Lo que dicen", "quienes han trabajado conmigo."],
+    "lead": "[Dos o tres citas cortas de ingenieros, PMs o founders. Pídelas ahora, mientras el trabajo está fresco.]",
+    "items": [
+      { "quote": "[Cita de dos líneas de un ingeniero con quien trabajaste]", "name": "[Nombre]", "role": "[Rol, empresa]" },
+      { "quote": "[Cita de dos líneas de un founder o cliente]", "name": "[Nombre]", "role": "[Rol, empresa]" },
+      { "quote": "[Cita de dos líneas de un PM o líder de diseño]", "name": "[Nombre]", "role": "[Rol, empresa]" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": ["¿Buscas una product designer", "que también construya?"],
+    "body": "Estoy disponible desde enero de 2027 para roles remotos de tiempo completo o contratos de largo plazo. Con gusto te muestro trabajo bajo NDA en una llamada.",
+    "ctas": [
+      { "label": "Descargar CV (PDF)", "href": "resume", "style": "primary" },
+      { "label": "paolabramlett@gmail.com", "href": "email", "style": "secondary" },
+      { "label": "LinkedIn", "href": "linkedin", "style": "secondary" },
+      { "label": "GitHub", "href": "github", "style": "secondary" }
+    ]
+  },
+  "footer": {
+    "text": "© 2026 Paola Bramlett · Oaxaca, México · Trabajo con clientes de todo el mundo",
+    "link": { "label": "¿Necesitas que construya un proyecto? Ver servicios", "href": "/es/#services" }
+  }
+}

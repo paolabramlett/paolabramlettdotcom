@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildHire } from './hire.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.paolabramlett.com';
@@ -1010,3 +1011,5 @@ for (const f of ['404.html', 'thanks/index.html', ...fs.readdirSync(path.join(RO
 }
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemap());
 console.log('wrote sitemap.xml');
+// Employer page (/hire, /es/contratar): noindex and kept out of the nav, footer and sitemap
+buildHire({ ROOT, V });
