@@ -386,8 +386,8 @@ p { text-wrap: pretty; }
 .rail { display: flex; gap: 20px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none;
   padding-inline: max(var(--gutter), (100% - var(--maxw)) / 2); scroll-padding-inline: max(var(--gutter), (100% - var(--maxw)) / 2); padding-bottom: 8px; }
 .rail::-webkit-scrollbar { display: none; }
-.rail.is-dragging { scroll-snap-type: none; cursor: grabbing; }
-.rail.is-dragging a { pointer-events: none; }
+.rail.is-dragging { scroll-snap-type: none; }
+.rail a { -webkit-user-drag: none; }
 .rail-card { position: relative; flex: 0 0 min(400px, 82vw); scroll-snap-align: start; display: flex; flex-direction: column; border-radius: var(--radius-md); overflow: hidden; background: #fff; border: 1px solid rgba(22, 19, 31, .09); user-select: none; -webkit-user-select: none; }
 .rail-card__media { position: relative; aspect-ratio: 400 / 250; overflow: hidden; background: var(--bg-alt); }
 .rail-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease-out); -webkit-user-drag: none; }
@@ -399,8 +399,6 @@ p { text-wrap: pretty; }
 .rail-card h3 a::after { content: ""; position: absolute; inset: 0; }
 .rail-card p { font-size: 14px; color: var(--ink-2); }
 .rail-card .link-arrow { font-size: 14px; }
-.drag-cursor { position: fixed; left: 0; top: 0; z-index: 150; pointer-events: none; width: 72px; height: 72px; margin: -36px 0 0 -36px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: #fff; font-weight: 500; font-size: 12px; transform: translate3d(var(--x, -200px), var(--y, -200px), 0) scale(var(--s, 0)); transition: transform 200ms var(--ease-out); }
-@media (hover: none), (pointer: coarse) { .drag-cursor { display: none; } }
 
 /* ── About ───────────────────────────────────────────── */
 .about { display: grid; grid-template-columns: 460px 1fr; gap: 96px; align-items: center; }

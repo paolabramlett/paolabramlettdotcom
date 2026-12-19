@@ -12,7 +12,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.paolabramlett.com';
 const LASTMOD = '2026-10-27';
 const WA = 'https://wa.link/8polhi';
-const V = '5';
+const V = '6';
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const attr = s => esc(s);

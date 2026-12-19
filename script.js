@@ -283,7 +283,7 @@
     });
   }
 
-  /* ── Rail: buttons, drag with inertia, drag cursor ───── */
+  /* ── Rail: buttons, drag with inertia ───────────────── */
   function initRail() {
     const rail = $('[data-rail]');
     if (!rail) return;
@@ -305,6 +305,7 @@
     rail.addEventListener('pointerdown', e => {
       if (e.pointerType !== 'mouse' || e.button !== 0) return;
       down = true; moved = 0; lastX = e.clientX; v = 0; gliding = false;
+      rail.classList.remove('is-dragging');
     });
     addEventListener('pointermove', e => {
       if (!down) return;
@@ -318,11 +319,13 @@
     addEventListener('pointerup', () => {
       if (!down) return;
       down = false;
+      setTimeout(() => { moved = 0; }); // after this gesture's click; later clicks (taps, Enter) pass
       if (!rail.classList.contains('is-dragging')) return;
       if (reduced()) { rail.classList.remove('is-dragging'); return; }
       gliding = true; schedule();
     });
-    rail.addEventListener('click', e => { if (moved > 4) { e.preventDefault(); e.stopPropagation(); moved = 0; } }, true);
+    rail.addEventListener('click', e => { if (moved > 4) { e.preventDefault(); e.stopPropagation(); } }, true);
+    rail.addEventListener('dragstart', e => e.preventDefault()); // no native link/image drag
     tasks.add(() => {
       if (!gliding) return false;
       v *= 0.94;
@@ -330,21 +333,6 @@
       if (Math.abs(v) < 0.4) { gliding = false; rail.classList.remove('is-dragging'); return false; }
       return true;
     });
-
-    const cursor = document.createElement('div');
-    cursor.className = 'drag-cursor';
-    cursor.setAttribute('aria-hidden', 'true');
-    const label = () => { cursor.textContent = t('Drag', 'Arrastra'); };
-    label();
-    langHooks.push(label);
-    document.body.appendChild(cursor);
-    rail.addEventListener('pointermove', e => {
-      if (!fine()) return;
-      cursor.style.setProperty('--x', e.clientX + 'px');
-      cursor.style.setProperty('--y', e.clientY + 'px');
-      cursor.style.setProperty('--s', 1);
-    });
-    rail.addEventListener('pointerleave', () => cursor.style.setProperty('--s', 0));
   }
 
   /* ── FAQ: one open at a time (fallback for details[name]) */
