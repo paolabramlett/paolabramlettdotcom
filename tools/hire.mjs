@@ -154,7 +154,7 @@ ${valid.map(quoteCard).join('\n')}
 }
 
 /* ── Page ────────────────────────────────────────────── */
-function page(L, d, t, V) {
+function page(L, d, t, V, langSwitch) {
   const other = L === 'en' ? 'es' : 'en';
   const url = SITE + ROUTES[L];
   const links = d.links;
@@ -172,7 +172,7 @@ function page(L, d, t, V) {
   const navLinks = d.nav.links.filter(l => rendered[l.href.slice(1)] !== false);
 
   const resumeBtn = (cls = '') => `<a class="btn btn--primary${cls}" href="${esc(links.resume)}" download target="_blank" rel="noopener">${esc(d.nav.resume)}</a>`;
-  const lang = `<div class="lang" role="group" aria-label="${esc(d.nav.language)}"><a href="${ROUTES.en}" hreflang="en" lang="en"${L === 'en' ? ' aria-current="true"' : ''}>EN<span class="sr-only"> English</span></a><span class="lang__sep" aria-hidden="true">/</span><a href="${ROUTES.es}" hreflang="es" lang="es"${L === 'es' ? ' aria-current="true"' : ''}>ES<span class="sr-only"> Español</span></a></div>`;
+  const lang = langSwitch(L, ROUTES);
 
   return `<!DOCTYPE html>
 <html lang="${L}">
@@ -307,11 +307,11 @@ ${exp.join('\n')}
 `;
 }
 
-export function buildHire({ ROOT, V, log = console.log }) {
+export function buildHire({ ROOT, V, langSwitch, log = console.log }) {
   for (const L of ['en', 'es']) {
     const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', `hire.${L}.json`), 'utf8'));
     const t = makeTracker();
-    const html = page(L, data, t, V);
+    const html = page(L, data, t, V, langSwitch);
     const out = path.join(ROOT, ROUTES[L].replace(/^\//, ''), 'index.html');
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, html);

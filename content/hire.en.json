@@ -14,7 +14,6 @@
     "label": "Page",
     "home": "Paola Bramlett, home",
     "menu": "Menu",
-    "language": "Language",
     "links": [
       { "label": "What I bring", "href": "#bring" },
       { "label": "Work", "href": "#work" },
