@@ -30,7 +30,7 @@ const SERVICE_KEYS = ['website', 'webapp', 'firstapp', 'finish'];
 /* ── Shared UI strings ───────────────────────────────── */
 const UI = {
   en: {
-    skip: 'Skip to content', home: 'Paola Bramlett, home', menu: 'Menu', mainNav: 'Main',
+    skip: 'Skip to content', home: 'Paola Bramlett, home', menu: 'Menu', mainNav: 'Main', newTab: '(opens in a new tab)',
     services: 'Services', work: 'Work', how: 'How it works', about: 'About', faq: 'FAQ', contact: 'Contact',
     start: 'Start a project', language: 'Language',
     svc: {
@@ -52,7 +52,7 @@ const UI = {
     },
   },
   es: {
-    skip: 'Saltar al contenido', home: 'Paola Bramlett, inicio', menu: 'Menú', mainNav: 'Principal',
+    skip: 'Saltar al contenido', home: 'Paola Bramlett, inicio', menu: 'Menú', mainNav: 'Principal', newTab: '(se abre en una pestaña nueva)',
     services: 'Servicios', work: 'Proyectos', how: 'Cómo trabajo', about: 'Sobre mí', faq: 'Preguntas', contact: 'Contacto',
     start: 'Empieza un proyecto', language: 'Idioma',
     svc: {
@@ -368,7 +368,7 @@ const HOME = {
     archH: 'Earlier work &amp; experiments.', prev: 'Previous', next: 'Next', archLabel: 'Earlier work and experiments',
     arch: { exploretogether: 'UX/UI · iOS, Android &amp; Web · 12 weeks', eventflow: 'Product design · Mobile &amp; Web · 10 weeks', mindspace: 'UX concept · 4 weeks' },
     archAlt: { exploretogether: 'ExploreTogether mobile screens for discovering and sharing travel destinations', eventflow: 'EventFlow event planning screens on mobile and desktop', mindspace: 'MindSpace mental health support platform on desktop and mobile' },
-    lab: [['LAB · AI-assisted build', 'World Cup 2026 pool', 'Designed and shipped end to end.', 'https://quiniela-mundial-2026.netlify.app/', '#8b5cf6'], ['LAB · Product prototype', 'Situationship Clarity Score', 'A small experiment in flow and first impressions.', 'https://situationship-clarity-score.netlify.app/', '#e879f9']],
+    lab: [['Landing page · Design &amp; build · Live', 'OLARA by ST Travel', 'A membership landing page for women who travel.', 'https://olara.sttravelshop.com/', { img: '/img/work/olara-hero', alt: 'OLARA landing page hero over a coastal photo' }, 'Visit the live site'], ['LAB · Product prototype', 'Situationship Clarity Score', 'A small experiment in flow and first impressions.', 'https://situationship-clarity-score.netlify.app/', '#e879f9']],
     tryIt: 'Try it live',
     aboutH: 'Hi, I’m Pao.<br />Designer and developer.',
     about: [
@@ -431,7 +431,7 @@ const HOME = {
     archH: 'Trabajo anterior y experimentos.', prev: 'Anterior', next: 'Siguiente', archLabel: 'Trabajo anterior y experimentos',
     arch: { exploretogether: 'UX/UI · iOS, Android y Web · 12 semanas', eventflow: 'Diseño de producto · Móvil y Web · 10 semanas', mindspace: 'Concepto UX · 4 semanas' },
     archAlt: { exploretogether: 'Pantallas móviles de ExploreTogether para descubrir y compartir destinos de viaje', eventflow: 'Pantallas de planeación de eventos de EventFlow en móvil y escritorio', mindspace: 'Plataforma de apoyo en salud mental MindSpace en escritorio y móvil' },
-    lab: [['LAB · Construido con IA', 'Quiniela Mundial 2026', 'Diseñada y lanzada de principio a fin.', 'https://quiniela-mundial-2026.netlify.app/', '#8b5cf6'], ['LAB · Prototipo de producto', 'Situationship Clarity Score', 'Un pequeño experimento de flujo y primera impresión.', 'https://situationship-clarity-score.netlify.app/', '#e879f9']],
+    lab: [['Landing page · Diseño y desarrollo · En vivo', 'OLARA by ST Travel', 'Una landing page de membresía para mujeres que viajan.', 'https://olara.sttravelshop.com/', { img: '/img/work/olara-hero', alt: 'Hero de la landing page de OLARA sobre una foto de la costa' }, 'Ver el sitio en vivo'], ['LAB · Prototipo de producto', 'Situationship Clarity Score', 'Un pequeño experimento de flujo y primera impresión.', 'https://situationship-clarity-score.netlify.app/', '#e879f9']],
     tryIt: 'Pruébalo',
     aboutH: 'Hola, soy Pao.<br />Diseño y programo.',
     about: [
@@ -708,13 +708,15 @@ function homePage(L) {
             <p>${a[L][1]}</p>
             <span class="link-arrow" aria-hidden="true">${u.read} ${arrow}</span>
           </div>
-        </article>`).concat(c.lab.map(([kick, title, desc, href, color]) => `        <article class="rail-card">
-          <div class="rail-card__media"><div class="rail-card__art" style="--a:${color}" aria-hidden="true">✦</div></div>
+        </article>`).concat(c.lab.map(([kick, title, desc, href, art, cta]) => `        <article class="rail-card">
+          <div class="rail-card__media">${typeof art === 'string'
+            ? `<div class="rail-card__art" style="--a:${art}" aria-hidden="true">✦</div>`
+            : `<img src="${art.img}-800.webp" srcset="${art.img}-400.webp 400w, ${art.img}-800.webp 800w" sizes="(max-width: 500px) 82vw, 400px" alt="${attr(art.alt)}" width="800" height="500" loading="lazy" draggable="false" />`}</div>
           <div class="rail-card__body">
             <span class="rail-card__kicker">${kick}</span>
-            <h3><a href="${href}" target="_blank" rel="noopener">${title}</a></h3>
+            <h3><a href="${href}" target="_blank" rel="noopener">${title}${art.img ? `<span class="sr-only"> ${u.newTab}</span>` : ''}</a></h3>
             <p>${desc}</p>
-            <span class="link-arrow" aria-hidden="true">${c.tryIt} ↗</span>
+            <span class="link-arrow" aria-hidden="true">${cta || c.tryIt} ↗</span>
           </div>
         </article>`)).join('\n');
 
