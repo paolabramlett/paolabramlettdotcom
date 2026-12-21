@@ -299,7 +299,7 @@ const foot = `\n  <script src="/script.js?v=${V}" defer></script>\n</body>\n</ht
 const PERSON = {
   '@type': 'Person', '@id': `${SITE}/#paola`, name: 'Paola Bramlett', alternateName: 'Pao Bramlett',
   jobTitle: 'Senior Product Designer',
-  description: 'Senior product designer with 7+ years of experience who also codes. Based in Oaxaca, Mexico, she designs, builds and launches websites, web apps and first apps (MVPs) for businesses in any industry, and maintains them after launch.',
+  description: 'Senior product designer with 6+ years of experience who also codes. Based in Oaxaca, Mexico, she designs, builds and launches websites, web apps and first apps (MVPs) for businesses in any industry, and maintains them after launch.',
   url: `${SITE}/`, image: `${SITE}/img/paola-bramlett.webp`, email: 'mailto:paolabramlett@gmail.com', telephone: '+52 951 408 2852',
   address: { '@type': 'PostalAddress', addressLocality: 'Oaxaca de Juárez', addressRegion: 'Oaxaca', addressCountry: 'MX' },
   knowsLanguage: ['en', 'es'],
@@ -336,7 +336,7 @@ const HOME = {
     desc: 'Senior product designer who codes. I design, build and launch websites, web apps and first apps for businesses in any industry, and stay with you after launch. From Oaxaca, Mexico.',
     h1: ['Your website, web app', 'or first app,', 'designed, built &amp; launched.'],
     h1sr: 'Your website, web app or first app, designed, built and launched.',
-    lead: 'I’m Paola, a senior product designer with 7+ years of experience who also codes. From Oaxaca, Mexico, I take your idea from the first sketch to a live product and stay with you after launch. I’m currently taking new projects, in English or Spanish.',
+    lead: 'I’m Paola, a senior product designer with 6+ years of experience who also codes. From Oaxaca, Mexico, I take your idea from the first sketch to a live product and stay with you after launch. I’m currently taking new projects, in English or Spanish.',
     cta: 'Tell me about your project',
     paths: [
       ['website', 'Website', 'A website that brings you clients', 'Landing pages and business websites, designed, built and ready to be found by search engines and AI assistants.', 'Businesses &amp; personal brands', 'Landing in 3–7 days', 'Laptop and phone showing a modern business website in soft pastel colors'],
@@ -359,7 +359,7 @@ const HOME = {
     whyH: 'One person, start to finish.',
     why: [
       ['Design + code', 'I design it and I build it. No hand-offs between a designer and a developer, nothing lost in between.'],
-      ['7+ years of experience', 'Senior product design for startups and businesses, the same process behind the projects above.'],
+      ['6+ years of experience', 'Senior product design for startups and businesses, the same process behind the projects above.'],
       ['English &amp; Spanish', 'Work with me in your language, from Mexico, the US, Canada or Europe.'],
       ['Your code and domain are yours', 'What we build belongs to you. If you ever want to move, I hand everything over.'],
       ['I stay after launch', 'Websites get my hosting &amp; care plan, with bug fixes and small data changes included. For apps, the care plan is quoted per project.'],
@@ -372,7 +372,7 @@ const HOME = {
     tryIt: 'Try it live',
     aboutH: 'Hi, I’m Pao.<br />Designer and developer.',
     about: [
-      'I’m Paola Bramlett, a senior product designer based in Oaxaca, Mexico. For 7+ years I’ve designed products for startups and businesses in Mexico, the US, Canada and Europe.',
+      'I’m Paola Bramlett, a senior product designer based in Oaxaca, Mexico. For 6+ years I’ve designed products for startups and businesses in Mexico, the US, Canada and Europe.',
       'I’ve designed for therapists, for children and their parents, and for truck drivers and fleet managers: people with very different needs and very little patience for confusing software.',
       'I also code. With Figma and AI-assisted development, I take projects from the first sketch to a live website or app, and I stay around after launch to keep it running.',
     ],
@@ -399,7 +399,7 @@ const HOME = {
     desc: 'Diseño y desarrollo de páginas web, web apps y tu primera app, desde Oaxaca, México. Una sola persona de la idea al lanzamiento, con mantenimiento después. Cotización a precio fijo.',
     h1: ['Tu sitio web, web app', 'o primera app:', 'diseño, desarrollo', 'y lanzamiento.'],
     h1sr: 'Tu sitio web, web app o primera app: diseño, desarrollo y lanzamiento.',
-    lead: 'Soy Paola, senior product designer con más de 7 años de experiencia que también programa. Desde Oaxaca, México, llevo tu idea del primer boceto a un producto en línea y me quedo contigo después del lanzamiento. Estoy tomando proyectos nuevos, en español o inglés.',
+    lead: 'Soy Paola, senior product designer con más de 6 años de experiencia que también programa. Desde Oaxaca, México, llevo tu idea del primer boceto a un producto en línea y me quedo contigo después del lanzamiento. Estoy tomando proyectos nuevos, en español o inglés.',
     cta: 'Cuéntame de tu proyecto',
     paths: [
       ['website', 'Sitio web', 'Un sitio web que te trae clientes', 'Landing pages y sitios para negocios, diseñados, construidos y listos para que buscadores y asistentes de IA los encuentren.', 'Negocios y marcas personales', 'Landing en 3–7 días', 'Laptop y teléfono con un sitio web moderno para un negocio en colores pastel'],
@@ -422,7 +422,7 @@ const HOME = {
     whyH: 'Una sola persona, de principio a fin.',
     why: [
       ['Diseño + código', 'Lo diseño y lo construyo. Sin pasar el proyecto de un diseñador a un programador, sin que nada se pierda en el camino.'],
-      ['Más de 7 años de experiencia', 'Diseño de producto senior para startups y negocios, el mismo proceso detrás de los proyectos de arriba.'],
+      ['Más de 6 años de experiencia', 'Diseño de producto senior para startups y negocios, el mismo proceso detrás de los proyectos de arriba.'],
       ['Español e inglés', 'Trabaja conmigo en tu idioma, desde México, Estados Unidos, Canadá o Europa.'],
       ['Tu código y tu dominio son tuyos', 'Lo que construimos te pertenece. Si algún día quieres cambiarte, te entrego todo.'],
       ['Me quedo después del lanzamiento', 'Los sitios web tienen mi plan de hosting y cuidado, con corrección de errores y pequeños cambios de datos incluidos. Para apps, el plan de cuidado se cotiza por proyecto.'],
@@ -435,7 +435,7 @@ const HOME = {
     tryIt: 'Pruébalo',
     aboutH: 'Hola, soy Pao.<br />Diseño y programo.',
     about: [
-      'Soy Paola Bramlett, senior product designer desde Oaxaca, México. Por más de 7 años he diseñado productos para startups y negocios en México, Estados Unidos, Canadá y Europa.',
+      'Soy Paola Bramlett, senior product designer desde Oaxaca, México. Por más de 6 años he diseñado productos para startups y negocios en México, Estados Unidos, Canadá y Europa.',
       'He diseñado para terapeutas, para niños y sus papás, y para conductores y gerentes de flotillas: personas con necesidades muy distintas y muy poca paciencia para software confuso.',
       'También programo. Con Figma y desarrollo asistido por IA, llevo los proyectos del primer boceto a un sitio o app en línea, y me quedo después del lanzamiento para mantenerlo funcionando.',
     ],
