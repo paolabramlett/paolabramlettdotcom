@@ -8,7 +8,7 @@
   ],
   "meta": {
     "title": "Paola Bramlett | Senior Product Designer who also ships the code",
-    "description": "Senior Product Designer with 7+ years in web and mobile products. I build Figma design systems and turn them into working Flutter and web code. Open to remote roles from January 2027."
+    "description": "Senior Product Designer with 6+ years in web and mobile products. I build Figma design systems and turn them into working Flutter and web code. Open to remote roles from January 2027."
   },
   "nav": {
     "label": "Page",
@@ -32,7 +32,7 @@
   "hero": {
     "availability": "Open to remote roles · Available January 2027",
     "h1": ["Senior Product Designer", "who also ships the code."],
-    "intro": "I’m Paola, a product designer with 7+ years designing web and mobile products for teams in Mexico, the US, Canada and Europe. I build design systems in Figma and turn them into working Flutter and web code, so what engineers receive is already close to production.",
+    "intro": "I’m Paola, a product designer with 6+ years designing web and mobile products for teams in Mexico, the US, Canada and Europe. I build design systems in Figma and turn them into working Flutter and web code, so what engineers receive is already close to production.",
     "ctas": [
       { "label": "Download résumé (PDF)", "href": "resume", "style": "primary" },
       { "label": "Email me", "href": "email", "style": "secondary" },
@@ -40,7 +40,7 @@
     ],
     "factsLabel": "Quick facts",
     "facts": [
-      { "label": "Experience", "value": "7+ years", "sub": "Product design for clients in Mexico, the US, Canada & Europe" },
+      { "label": "Experience", "value": "6+ years", "sub": "Product design for clients in Mexico, the US, Canada & Europe" },
       { "label": "Time zone", "value": "UTC−6 · Oaxaca", "sub": "Overlaps most US business hours" },
       { "label": "Languages", "value": "English & Spanish", "sub": "Fluent and client-facing in both" },
       { "label": "Looking for", "value": "Remote roles", "sub": "Full-time or contract · Senior Product Designer, Design Engineer" }

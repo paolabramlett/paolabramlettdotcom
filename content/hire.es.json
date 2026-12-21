@@ -8,7 +8,7 @@
   ],
   "meta": {
     "title": "Paola Bramlett | Senior Product Designer que también programa",
-    "description": "Senior Product Designer con más de 7 años en productos web y móviles. Construyo design systems en Figma y los convierto en código Flutter y web. Disponible para roles remotos desde enero de 2027."
+    "description": "Senior Product Designer con más de 6 años en productos web y móviles. Construyo design systems en Figma y los convierto en código Flutter y web. Disponible para roles remotos desde enero de 2027."
   },
   "nav": {
     "label": "Página",
@@ -32,7 +32,7 @@
   "hero": {
     "availability": "Abierta a roles remotos · Disponible desde enero de 2027",
     "h1": ["Senior Product Designer", "que también programa."],
-    "intro": "Soy Paola, product designer con más de 7 años diseñando productos web y móviles para equipos en México, Estados Unidos, Canadá y Europa. Construyo design systems en Figma y los convierto en código Flutter y web, para que lo que recibe el equipo de desarrollo ya esté cerca de producción.",
+    "intro": "Soy Paola, product designer con más de 6 años diseñando productos web y móviles para equipos en México, Estados Unidos, Canadá y Europa. Construyo design systems en Figma y los convierto en código Flutter y web, para que lo que recibe el equipo de desarrollo ya esté cerca de producción.",
     "ctas": [
       { "label": "Descargar CV (PDF)", "href": "resume", "style": "primary" },
       { "label": "Escríbeme", "href": "email", "style": "secondary" },
@@ -40,7 +40,7 @@
     ],
     "factsLabel": "Datos rápidos",
     "facts": [
-      { "label": "Experiencia", "value": "Más de 7 años", "sub": "Diseño de producto para clientes en México, EE. UU., Canadá y Europa" },
+      { "label": "Experiencia", "value": "Más de 6 años", "sub": "Diseño de producto para clientes en México, EE. UU., Canadá y Europa" },
       { "label": "Zona horaria", "value": "UTC−6 · Oaxaca", "sub": "Coincide con la mayor parte del horario laboral de EE. UU." },
       { "label": "Idiomas", "value": "Español e inglés", "sub": "Fluida y en trato directo con clientes en ambos" },
       { "label": "Busco", "value": "Roles remotos", "sub": "Tiempo completo o contrato · Senior Product Designer, Design Engineer" }
