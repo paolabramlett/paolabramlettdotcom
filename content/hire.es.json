@@ -85,7 +85,7 @@
         "tag": "Móvil · Design system · Desarrollo",
         "title": "De un prototipo web a una app nativa de iOS, de principio a fin",
         "summary": "Una app de membresías, cuotas y eventos para organizaciones estudiantiles. Tomé el prototipo web del founder y lo convertí en un producto iOS con alcance definido, diseñado y construido.",
-        "role": "Senior Product Designer · líder de diseño y desarrollo",
+        "role": "Diseñadora UX/UI Senior · líder de diseño y desarrollo",
         "scope": "Design system, alcance, app en Flutter, backend en Supabase",
         "status": "En desarrollo",
         "statusTone": "dev",
@@ -133,7 +133,7 @@
         "tag": "Logística · IA · Web app",
         "title": "Predecir fallas en camiones, empezando por datos que los conductores sí van a registrar",
         "summary": "Registros manuales rápidos más datos de herramientas conectadas, para que la IA anticipe fallas antes de que sucedan.",
-        "role": "Senior Product Designer",
+        "role": "Diseñadora UX/UI Senior",
         "scope": "[Agregar: investigación, flujos, design system, prototipo…]",
         "status": "En desarrollo",
         "statusTone": "dev",
@@ -197,7 +197,7 @@
     "title": ["Dónde", "he trabajado."],
     "lead": "CV completo con fechas y referencias disponible en PDF.",
     "rows": [
-      { "dates": "ago 2023 – ene 2027", "role": "Senior Product Designer", "company": "Geekbears · remoto", "description": "Diseño y desarrollo de productos para clientes en salud mental, educación, logística, bienes raíces y hotelería. Design systems en Figma, apps en Flutter, PRDs y documentos de alcance, trabajando directamente con founders y el equipo de desarrollo." },
+      { "dates": "ago 2023 – ene 2027", "role": "Diseñadora UX/UI Senior", "company": "Geekbears · remoto", "description": "Diseño y desarrollo de productos para clientes en salud mental, educación, logística, bienes raíces y hotelería. Design systems en Figma, apps en Flutter, PRDs y documentos de alcance, trabajando directamente con founders y el equipo de desarrollo." },
       { "dates": "sep 2025 – mar 2026", "role": "Diseñadora UX/UI", "company": "AskTuring AI", "description": "Renové la interfaz del producto y diseñé funciones nuevas con el equipo, trabajando de la mano con desarrollo para agilizar el handoff y que cada función saliera a tiempo y con alta calidad." },
       { "dates": "2021 – hoy", "role": "Diseñadora de Producto y Desarrolladora Web", "company": "Freelance · Paola Bramlett", "description": "Sitios web, web apps y primeras apps para pequeños negocios y founders, del discovery y el diseño al lanzamiento, el hosting y el mantenimiento." },
       { "dates": "2017 – 2022", "role": "Social Media Marketing Manager", "company": "Freelance · Paola Bramlett", "description": "Estrategia y diseño de contenido mensual para marcas de servicios legales, hotelería y coaching de liderazgo: calendarios de contenido, carruseles, reels y clips de podcast, hechos con plantillas de marca reutilizables." }

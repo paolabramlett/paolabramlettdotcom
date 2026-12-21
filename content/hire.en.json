@@ -85,7 +85,7 @@
         "tag": "Mobile · Design system · Build",
         "title": "From a web prototype to a native iOS app, end to end",
         "summary": "A membership, dues and events app for student organizations. I took the founder’s web prototype and turned it into a scoped, designed and built iOS product.",
-        "role": "Senior Product Designer · design & build lead",
+        "role": "Senior UX/UI Designer · design & build lead",
         "scope": "Design system, scope, Flutter app, Supabase backend",
         "status": "In development",
         "statusTone": "dev",
@@ -133,7 +133,7 @@
         "tag": "Logistics · AI · Web app",
         "title": "Predicting truck failures, starting with data drivers will actually log",
         "summary": "Quick manual logs plus data from connected tools, so AI can flag failures before they happen.",
-        "role": "Senior Product Designer",
+        "role": "Senior UX/UI Designer",
         "scope": "[Add: research, flows, design system, prototype…]",
         "status": "In development",
         "statusTone": "dev",
@@ -197,7 +197,7 @@
     "title": ["Where I’ve", "worked."],
     "lead": "Full résumé with dates and references available as a PDF.",
     "rows": [
-      { "dates": "Aug 2023 – Jan 2027", "role": "Senior Product Designer", "company": "Geekbears · remote", "description": "Design and build for client products in mental health, education, logistics, real estate and hospitality. Figma design systems, Flutter apps, PRDs and scope documents, working directly with founders and the dev team." },
+      { "dates": "Aug 2023 – Jan 2027", "role": "Senior UX/UI Designer", "company": "Geekbears · remote", "description": "Design and build for client products in mental health, education, logistics, real estate and hospitality. Figma design systems, Flutter apps, PRDs and scope documents, working directly with founders and the dev team." },
       { "dates": "Sep 2025 – Mar 2026", "role": "UX/UI Designer", "company": "AskTuring AI", "description": "Revamped the product UI and designed new features with the team, working hand in hand with developers to streamline the handoff so each feature launched on time and at high quality." },
       { "dates": "2021 – present", "role": "Product Designer & Developer", "company": "Freelance · Paola Bramlett", "description": "Websites, web apps and first apps for small businesses and founders, from discovery and design to launch, hosting and care." },
       { "dates": "2017 – 2022", "role": "Social Media Marketing Manager", "company": "Freelance · Paola Bramlett", "description": "Monthly content strategy and design for brands in legal services, hospitality and leadership coaching: content calendars, carousels, reels and podcast clips, produced from reusable brand templates." }
