@@ -96,8 +96,8 @@ const CASES = {
   },
   fleet: {
     url: '/work/ai-fleet-maintenance-platform/', img: 'case-fleet',
-    en: { title: 'Predicting truck failures, starting with data drivers will actually log', desc: 'Quick manual logs plus data from connected tools, so AI can flag failures before they happen.', role: 'Senior Product Designer', domain: 'Logistics · AI', status: 'In development', alt: 'Concept visualization of a fleet maintenance dashboard on a tablet, with truck health and an alert' },
-    es: { title: 'Predecir fallas en camiones, empezando por datos que los conductores sí van a registrar', desc: 'Registros manuales rápidos más datos de herramientas conectadas, para que la IA anticipe fallas antes de que sucedan.', role: 'Senior Product Designer', domain: 'Logística · IA', status: 'En desarrollo', alt: 'Visualización de concepto de un dashboard de mantenimiento de flotillas en una tablet, con el estado de los camiones y una alerta' },
+    en: { title: 'Predicting truck failures, starting with data drivers will actually log', desc: 'Quick manual logs plus data from connected tools, so AI can flag failures before they happen.', role: 'Senior UX/UI Designer', domain: 'Logistics · AI', status: 'In development', alt: 'Concept visualization of a fleet maintenance dashboard on a tablet, with truck health and an alert' },
+    es: { title: 'Predecir fallas en camiones, empezando por datos que los conductores sí van a registrar', desc: 'Registros manuales rápidos más datos de herramientas conectadas, para que la IA anticipe fallas antes de que sucedan.', role: 'Diseñadora UX/UI Senior', domain: 'Logística · IA', status: 'En desarrollo', alt: 'Visualización de concepto de un dashboard de mantenimiento de flotillas en una tablet, con el estado de los camiones y una alerta' },
   },
 };
 const ARCHIVE = {
